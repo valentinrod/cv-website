@@ -1,0 +1,18 @@
+# Valentín Rodríguez
+
+> Cofounder who runs customer success and builds the software and AI agents behind it. 4+ years running customer success and client operations in EdTech and Talent. At Supertest: customer success for 18 institutional accounts and 2,100+ active students, plus product features and AI agents shipped with Claude Code.
+
+Open to: Customer Success Manager, Head of Customer Success, Account Manager, Client Operations, GTM / Operations, People Operations, Technical Recruiter, Head of People. Remote, on-site in Colombia, or relocation with visa sponsorship. Based in Barranquilla, Colombia (UTC-5, America/Bogota).
+
+## CV
+
+- [CV in Markdown](https://valentinrod.com/cv.md): the full CV as plain text, the best version for AI agents
+- [CV as JSON Resume](https://valentinrod.com/resume.json): the same facts as structured data
+- [CV as PDF](https://valentinrod.com/Valentin-Rodriguez-CV.pdf): two pages
+- [Website](https://valentinrod.com): the visual version, with screenshots and videos
+
+## Contact
+
+- Email: valentin.rj@hotmail.com
+- [LinkedIn](https://www.linkedin.com/in/valenrodriguez/)
+- [Book a call](https://calendly.com/avvyco/30min)

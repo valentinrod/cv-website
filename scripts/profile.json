@@ -1,0 +1,69 @@
+{
+ "name": "Valentín Rodríguez",
+ "headline": "Customer Success & Client Operations · Cofounder who builds software and AI agents",
+ "summary": "Cofounder who runs customer success and builds the software and AI agents behind it. 4+ years running customer success and client operations in EdTech and Talent. At Supertest: customer success for 18 institutional accounts and 2,100+ active students, plus product features and AI agents shipped with Claude Code.",
+ "site": "https://valentinrod.com",
+ "location": {"city": "Barranquilla", "region": "Atlántico", "country": "Colombia", "countryCode": "CO", "timezone": "UTC-5, America/Bogota"},
+ "openTo": {
+  "roles": ["Customer Success Manager", "Head of Customer Success", "Account Manager", "Client Operations", "GTM / Operations", "People Operations", "Technical Recruiter", "Head of People"],
+  "arrangement": "Remote, on-site in Colombia, or relocation with visa sponsorship"
+ },
+ "languages": [{"language": "Spanish", "note": "native"}, {"language": "English", "note": "professional; works with US and European clients since 2020"}],
+ "contact": {
+  "email": "valentin.rj@hotmail.com",
+  "phones": [{"country": "Colombia", "number": "+57 312 623 0946"}, {"country": "United States", "number": "+1 754 202 5286"}],
+  "linkedin": "https://www.linkedin.com/in/valenrodriguez/",
+  "github": "https://github.com/valentinrod",
+  "call": "https://calendly.com/avvyco/30min",
+  "pdf": "https://valentinrod.com/Valentin-Rodriguez-CV.pdf"
+ },
+ "numbers": [
+  "18 institutional accounts (schools and universities) managed at Supertest",
+  "2,100+ active students supported",
+  "$200K ARR projected for Supertest",
+  "$872K ARR at peak at Avvy Talent, with 200+ placements across 40+ client accounts",
+  "100+ tech professionals recruited and placed",
+  "4 companies co-founded since 2019",
+  "202 pull requests merged across 9 repositories, 23 Oct to 18 Dec 2026"
+ ],
+ "experience": [
+  {"org": "Supertest", "role": "Cofounder, Customer Success & Client Operations", "start": "2026-01", "end": null, "url": "https://supertest.co", "group": "Companies founded",
+   "about": "AI exam-prep platform (Saber 11, Saber Pro) sold B2B to schools and universities in Colombia.",
+   "points": ["Runs onboarding and retention for 18 institutional accounts and 2,100+ active students. Projected $200K ARR.",
+              "Designed the customer success lifecycle, with a weekly check that triggers a rescue plan. Goal agreed: 30%+ of students active weekly.",
+              "Shipped product features with Claude Code (API, web, mobile): 202 pull requests merged across 9 repositories in two months.",
+              "Built the tools and AI agents that run support triage, sales follow-up and lead capture."]},
+  {"org": "Avvy Talent", "role": "Co-Founder, People Ops & Talent", "start": "2022-01", "end": "2026-06", "url": "https://avvy.co", "group": "Companies founded",
+   "about": "LATAM staff augmentation and recruiting agency serving U.S. and European tech companies.",
+   "points": ["$872K ARR at peak, 200+ tech talent placements, 40+ client accounts in the US and Europe.",
+              "Ran people operations for fully remote teams.",
+              "Closed in June 2026 through an orderly wind-down of client and contractor contracts."]},
+  {"org": "MondayLoop", "role": "Co-Founder", "start": "2025-01", "end": "2025-08", "url": "", "group": "Companies founded",
+   "about": "Consumer mobile apps.", "points": ["4 consumer apps (calorie tracker, dog breed ID, AI image tools), 1,000+ downloads."]},
+  {"org": "Rutana", "role": "Co-Founder", "start": "2019-03", "end": "2020-03", "url": "", "group": "Companies founded",
+   "about": "University car-sharing app.", "points": ["4 campuses, 2,000+ users, 500+ shared rides."]},
+  {"org": "Farmu", "role": "Customer Experience Lead", "start": "2021-11", "end": "2022-03", "url": "https://www.farmu.com.co/", "group": "Earlier career",
+   "about": "VC-backed online drugstore.", "points": ["Built the Customer Experience function from scratch: hiring, CRM, support tooling and KPIs."]},
+  {"org": "Lean Solutions Group", "role": "Settlements Coordinator", "start": "2020-06", "end": "2021-10", "url": "https://www.leangroup.com/", "group": "Earlier career",
+   "about": "Nearshore services for U.S. logistics companies.", "points": ["Led contractor settlements for two U.S. logistics terminals: 200+ monthly payments."]},
+  {"org": "Banco Serfinanza", "role": "Commercial Credit Analyst", "start": "2018-03", "end": "2019-03", "url": "https://bancoserfinanza.com/", "group": "Earlier career",
+   "about": "Colombian bank.", "points": ["Credit analysis of corporate clients for lending decisions."]}
+ ],
+ "skills": [
+  {"name": "Customer success and operations", "keywords": ["Customer onboarding", "Retention and renewals", "Account management (B2B, institutional)", "Customer lifecycle design", "Support operations", "CRM (Attio)", "Usage reporting"]},
+  {"name": "People and talent", "keywords": ["Technical recruiting", "Staff augmentation", "People operations for remote teams", "Contractor management"]},
+  {"name": "AI and automation", "keywords": ["Claude Code", "AI agents", "n8n", "ManyChat", "WhatsApp and Instagram automation"]},
+  {"name": "Software", "keywords": ["TypeScript", "Next.js", "NestJS", "Supabase (Postgres)", "Python", "GitHub", "PostHog", "Linear"]}
+ ],
+ "education": [
+  {"org": "Universidad del Norte", "what": "BA, Business Administration", "where": "Barranquilla, Colombia", "start": "2012", "end": "2017"},
+  {"org": "Valencia College", "what": "HR Management Certificate", "where": "Orlando, FL, United States", "start": "2014", "end": "2014"},
+  {"org": "Endeavor Accelerator", "what": "Dream Bigger Program", "where": "Colombia", "start": "2024", "end": "2024"}
+ ],
+ "community": [
+  "Supabase Community Meetups: host in Bogotá, Barranquilla and Cartagena (2023 to present)",
+  "Caribedev.org: community sponsor (2023 to present)",
+  "RevenueCat Shipathon, Barranquilla (2025)",
+  "Startup Grind Global, San Francisco: Startup Pitches speaker (2024)"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "intro": "Built with Claude Code at Supertest. Agents prepare the work; a person approves anything that reaches a customer or production. Names are blurred in the screenshots.",
+ "introCv": "Built with Claude Code at Supertest. Agents prepare the work; a person approves anything that reaches a customer or production.",
+ "groups": [
+  {
+   "id": "software",
+   "label": "Software shipped"
+  },
+  {
+   "id": "ops",
+   "label": "Operations and AI agents"
+  }
+ ],
+ "github": {
+  "title": "GitHub activity",
+  "note": "Commits on the main branch of Supertest's private repositories, {period}. Source: GitHub API."
+ },
+ "show": 3,
+ "projects": [
+  {
+   "area": "Engineering",
+   "name": "Agentic Delivery Workflow",
+   "line": "Spec, coding agents, a QA agent and my approval: how I ship production code.",
+   "text": "A written spec with my decisions, Claude Code sessions that write the code and its tests, and a QA agent that reviews the pull request and leaves a verdict. I merge.",
+   "out": "202 pull requests merged across 9 repositories, 23 Oct to 18 Dec 2026; 82 with a QA verdict.",
+   "tools": [
+    "Claude Code",
+    "GitHub",
+    "Linear",
+    "TypeScript"
+   ],
+   "cv": "Spec, Claude Code sessions that write code and tests, a QA agent that reviews pull requests; I merge. 202 merged across 9 repositories in two months.",
+   "group": "software"
+  },
+  {
+   "area": "Product",
+   "name": "School Plan and Usage Reports",
+   "line": "Each school's yearly plan, measured live, plus a Monday usage email.",
+   "text": "Customer Success sets each school's yearly plan: mock exam calendar and usage goals. The platform tracks it from real activity and emails every school its weekly usage on Mondays.",
+   "tools": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "cv": "Each school's yearly plan (mock exams, usage goals) tracked from real activity, plus a usage email every Monday.",
+   "group": "software"
+  },
+  {
+   "area": "Data",
+   "name": "Saber 11 School Ranking",
+   "line": "A public ranking of 11,137 schools, built from open exam data.",
+   "text": "Public site that ranks 11,137 schools and 1,115 municipalities on the 2026 national exam from open government data, with search and a profile per school. A report request form feeds the CRM.",
+   "link": "https://www.supertest.co/resultados",
+   "linkText": "supertest.co/resultados",
+   "tools": [
+    "Next.js",
+    "Python",
+    "Supabase",
+    "Attio"
+   ],
+   "img": "assets/proj-saber11-ranking.png",
+   "shape": "fit",
+   "cv": "supertest.co/resultados ranks 11,137 schools and 1,115 municipalities from open data; report requests feed the CRM.",
+   "group": "software"
+  },
+  {
+   "area": "Product",
+   "name": "Two-Session Mock Exam",
+   "line": "The full Saber 11 mock in the official format: 254 questions in two sessions.",
+   "text": "The Saber 11 mock in the official 2026 format: 254 questions in two 4.5-hour sessions, each with a server-side clock. Shipped across the API, school admin, student web app, mobile app and SDK.",
+   "tools": [
+    "NestJS",
+    "Next.js",
+    "Supabase",
+    "TypeScript"
+   ],
+   "cv": "254 questions in two 4.5-hour sessions with a server-side clock, shipped across API, school admin, web app, mobile app and SDK.",
+   "group": "software"
+  },
+  {
+   "area": "Product",
+   "name": "Saber Pro and TyT",
+   "line": "University exams: the official 136-question mock and mocks by module.",
+   "text": "The official Saber Pro mock (136 questions in 4 h 40, with the written module), mocks by module, Saber TyT and academic periods by semester.",
+   "tools": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "cv": "The official Saber Pro mock (136 questions, written module included), mocks by module, Saber TyT and semesters.",
+   "group": "software"
+  },
+  {
+   "area": "Product",
+   "name": "Homework and Live Quiz",
+   "line": "Teachers assign questions with a deadline or run a live quiz in class.",
+   "text": "Homework: 1 to 15 questions with a deadline; students see the correction and the explanation. Live quiz: up to 10 questions on the projector; students vote from their phones with a 6-digit PIN.",
+   "tools": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "cv": "Homework with deadlines and explanations, and a live quiz that students answer from their phones with a PIN.",
+   "group": "software"
+  },
+  {
+   "area": "Product",
+   "name": "Supertest English",
+   "line": "Landing page and clickable prototype for a new English product.",
+   "text": "Landing page for a new English product, plus a password-protected clickable prototype with student, school and admin views, using real questions from the bank.",
+   "link": "https://www.supertest.co/ingles",
+   "linkText": "supertest.co/ingles",
+   "tools": [
+    "Next.js",
+    "Tailwind CSS",
+    "TypeScript"
+   ],
+   "img": "assets/proj-english.png",
+   "shape": "fit",
+   "cv": "Landing page (supertest.co/ingles) for a new product on the English section of the exam, plus a clickable prototype with student, school and admin views using real questions from the bank.",
+   "group": "software",
+   "pdf": false
+  },
+  {
+   "area": "Success",
+   "name": "Customer Success Plan",
+   "line": "A six-stage lifecycle with a weekly traffic-light check.",
+   "text": "Six stages: handoff, onboarding, adoption, monthly follow-up, renewal and expansion. A weekly traffic-light check triggers a rescue plan when adoption drops.",
+   "out": "Goal agreed: 30%+ weekly active students. Proposed: 80%+ renewals.",
+   "tools": [
+    "Claude Code",
+    "Attio",
+    "Supabase",
+    "n8n"
+   ],
+   "img": "assets/proj-customer-success-plan.png",
+   "shape": "v",
+   "cv": "Six stages from signed deal to renewal, with a weekly traffic-light check and rescue plan. Goal agreed: 30%+ weekly active students.",
+   "group": "ops"
+  },
+  {
+   "area": "Sales",
+   "name": "Sales Cockpit",
+   "line": "A daily list of who to contact, built on the live CRM pipeline.",
+   "text": "Daily list of who to contact on the live CRM pipeline: replies first, then overdue follow-ups, with one-click logging. Bulk instructions in plain language, approved before anything is written.",
+   "out": "87 open deals at the time of the screenshot.",
+   "tools": [
+    "Claude Code",
+    "Attio",
+    "n8n",
+    "ManyChat"
+   ],
+   "img": "assets/proj-sales-cockpit.png",
+   "shape": "v",
+   "cv": "Daily cockpit on the live CRM pipeline: who to contact today, replies first, then overdue follow-ups, with one-click logging.",
+   "group": "ops"
+  },
+  {
+   "area": "Support",
+   "name": "Support Triage Agent",
+   "line": "Reads chat, Slack and product errors every morning and opens the tickets.",
+   "text": "Every morning it reads support chat, Slack and product errors, checks each case against production data (read-only) and opens a ticket for the right team. It never replies to customers.",
+   "out": "Over 20 tickets opened and routed in its first weeks.",
+   "tools": [
+    "Claude Code",
+    "Crisp",
+    "Slack",
+    "PostHog",
+    "Supabase",
+    "Linear"
+   ],
+   "cv": "Every morning it reads support chat, Slack and product errors, checks each case against production data (read-only) and opens a numbered ticket for the right team. It never replies to customers. Over 20 tickets routed in its first weeks.",
+   "group": "ops"
+  },
+  {
+   "area": "Success",
+   "name": "Customer Journey Map",
+   "line": "One map of the B2B and B2C journey, from first touch to renewal.",
+   "text": "Interactive map of the B2B and B2C journey, from first touch to renewal. Each step shows its channels and what is still missing.",
+   "out": "The source of truth for the cockpit, ManyChat, n8n and the sales playbook.",
+   "tools": [
+    "Claude Code",
+    "HTML / JS",
+    "Artifacts"
+   ],
+   "img": "assets/proj-journey-map.png",
+   "shape": "h",
+   "cv": "One map of the whole journey, institutions and families, from first touch to renewal. Each step shows its channels and what is still missing.",
+   "group": "ops"
+  },
+  {
+   "area": "Sales",
+   "name": "ManyChat Setup",
+   "line": "12 automations that turn social conversations into qualified leads.",
+   "text": "Instagram DMs and comments move to WhatsApp, triage separates schools from families, then follow-up, opt-out and fallback flows take over. Contacts sync to the CRM.",
+   "out": "12 automations, one entry point for every social lead.",
+   "tools": [
+    "ManyChat",
+    "WhatsApp",
+    "Instagram",
+    "n8n",
+    "Attio"
+   ],
+   "img": "assets/proj-manychat-flow.png",
+   "shape": "sq",
+   "cv": "12 automations: Instagram DMs and comments move to WhatsApp, triage separates schools from families, and contacts sync to the CRM.",
+   "group": "ops"
+  },
+  {
+   "area": "Sales",
+   "name": "Weekly Lead Review",
+   "line": "Surfaces interested organizations that have no open deal yet.",
+   "text": "Every Friday it reads email, meeting notes and the calendar, and sends me on Slack the interested organizations with no open deal. It writes to the CRM only after I reply.",
+   "out": "A recent list: 11 leads from seven weeks of conversations.",
+   "tools": [
+    "Claude Code",
+    "Gmail",
+    "Attio",
+    "Fireflies",
+    "Google Calendar",
+    "Slack"
+   ],
+   "cv": "Every Friday it reads email, meeting notes and the calendar, finds interested organizations with no open deal and sends me a list on Slack. It writes to the CRM only after I confirm.",
+   "group": "ops"
+  },
+  {
+   "area": "Success",
+   "name": "Exam Integrity Report",
+   "line": "A two-page report for the school after each mock exam.",
+   "text": "After each mock exam it crosses exam records with product analytics: who sat the test, time away from it and possible copying signals. Read-only; I review each report before it goes to the school.",
+   "tools": [
+    "Claude Code",
+    "Supabase",
+    "PostHog"
+   ],
+   "cv": "After each mock exam it crosses exam records with product analytics (attendance, time away from the test, copying signals) into a two-page PDF. I review it before it goes to the school.",
+   "group": "ops"
+  },
+  {
+   "area": "Quality",
+   "name": "Question Bank Review",
+   "line": "Agents re-solve exam questions blind to confirm every answer key.",
+   "text": "Agents solve each question without seeing the answer key and compare our booklets with the official guide. I approve every change.",
+   "out": "199 of 199 answer keys confirmed in the latest review.",
+   "tools": [
+    "Claude Code",
+    "Supabase",
+    "Python"
+   ],
+   "cv": "Agents solve each exam question without seeing the answer key and compare our booklets with the official guide. 199 of 199 answer keys confirmed in the latest review; I approve every change.",
+   "group": "ops"
+  },
+  {
+   "area": "Operations",
+   "name": "Agent Control Desk",
+   "line": "Eight standing agent sessions, one per area, that hand work to each other.",
+   "text": "Eight permanent Claude sessions (sales, marketing, academic quality, admin, engineering, customer success, support, video) pass work through tickets and a shared board. A person approves what reaches a customer or production.",
+   "tools": [
+    "Claude Code",
+    "Linear",
+    "Slack"
+   ],
+   "cv": "Eight permanent Claude sessions, one per area, that pass work to each other through tickets and a shared board. Each one prepares; a person approves what reaches a customer or production.",
+   "group": "ops"
+  }
+ ]
+}

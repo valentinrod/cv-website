@@ -1,0 +1,399 @@
+{
+ "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+ "basics": {
+  "name": "Valentín Rodríguez",
+  "label": "Customer Success & Client Operations · Cofounder who builds software and AI agents",
+  "email": "valentin.rj@hotmail.com",
+  "phone": "+57 312 623 0946",
+  "url": "https://valentinrod.com",
+  "summary": "Cofounder who runs customer success and builds the software and AI agents behind it. 4+ years running customer success and client operations in EdTech and Talent. At Supertest: customer success for 18 institutional accounts and 2,100+ active students, plus product features and AI agents shipped with Claude Code.",
+  "location": {
+   "city": "Barranquilla",
+   "region": "Atlántico",
+   "countryCode": "CO"
+  },
+  "profiles": [
+   {
+    "network": "LinkedIn",
+    "url": "https://www.linkedin.com/in/valenrodriguez/"
+   },
+   {
+    "network": "GitHub",
+    "username": "valentinrod",
+    "url": "https://github.com/valentinrod"
+   }
+  ]
+ },
+ "work": [
+  {
+   "name": "Supertest",
+   "position": "Cofounder, Customer Success & Client Operations",
+   "url": "https://supertest.co",
+   "startDate": "2026-01",
+   "summary": "AI exam-prep platform (Saber 11, Saber Pro) sold B2B to schools and universities in Colombia.",
+   "highlights": [
+    "Runs onboarding and retention for 18 institutional accounts and 2,100+ active students. Projected $200K ARR.",
+    "Designed the customer success lifecycle, with a weekly check that triggers a rescue plan. Goal agreed: 30%+ of students active weekly.",
+    "Shipped product features with Claude Code (API, web, mobile): 202 pull requests merged across 9 repositories in two months.",
+    "Built the tools and AI agents that run support triage, sales follow-up and lead capture."
+   ]
+  },
+  {
+   "name": "Avvy Talent",
+   "position": "Co-Founder, People Ops & Talent",
+   "url": "https://avvy.co",
+   "startDate": "2022-01",
+   "endDate": "2026-06",
+   "summary": "LATAM staff augmentation and recruiting agency serving U.S. and European tech companies.",
+   "highlights": [
+    "$872K ARR at peak, 200+ tech talent placements, 40+ client accounts in the US and Europe.",
+    "Ran people operations for fully remote teams.",
+    "Closed in June 2026 through an orderly wind-down of client and contractor contracts."
+   ]
+  },
+  {
+   "name": "MondayLoop",
+   "position": "Co-Founder",
+   "startDate": "2025-01",
+   "endDate": "2025-08",
+   "summary": "Consumer mobile apps.",
+   "highlights": [
+    "4 consumer apps (calorie tracker, dog breed ID, AI image tools), 1,000+ downloads."
+   ]
+  },
+  {
+   "name": "Rutana",
+   "position": "Co-Founder",
+   "startDate": "2019-03",
+   "endDate": "2020-03",
+   "summary": "University car-sharing app.",
+   "highlights": [
+    "4 campuses, 2,000+ users, 500+ shared rides."
+   ]
+  },
+  {
+   "name": "Farmu",
+   "position": "Customer Experience Lead",
+   "url": "https://www.farmu.com.co/",
+   "startDate": "2021-11",
+   "endDate": "2022-03",
+   "summary": "VC-backed online drugstore.",
+   "highlights": [
+    "Built the Customer Experience function from scratch: hiring, CRM, support tooling and KPIs."
+   ]
+  },
+  {
+   "name": "Lean Solutions Group",
+   "position": "Settlements Coordinator",
+   "url": "https://www.leangroup.com/",
+   "startDate": "2020-06",
+   "endDate": "2021-10",
+   "summary": "Nearshore services for U.S. logistics companies.",
+   "highlights": [
+    "Led contractor settlements for two U.S. logistics terminals: 200+ monthly payments."
+   ]
+  },
+  {
+   "name": "Banco Serfinanza",
+   "position": "Commercial Credit Analyst",
+   "url": "https://bancoserfinanza.com/",
+   "startDate": "2018-03",
+   "endDate": "2019-03",
+   "summary": "Colombian bank.",
+   "highlights": [
+    "Credit analysis of corporate clients for lending decisions."
+   ]
+  }
+ ],
+ "education": [
+  {
+   "institution": "Universidad del Norte",
+   "area": "BA, Business Administration",
+   "startDate": "2012",
+   "endDate": "2017"
+  },
+  {
+   "institution": "Valencia College",
+   "area": "HR Management Certificate",
+   "startDate": "2014",
+   "endDate": "2014"
+  },
+  {
+   "institution": "Endeavor Accelerator",
+   "area": "Dream Bigger Program",
+   "startDate": "2024",
+   "endDate": "2024"
+  }
+ ],
+ "skills": [
+  {
+   "name": "Customer success and operations",
+   "keywords": [
+    "Customer onboarding",
+    "Retention and renewals",
+    "Account management (B2B, institutional)",
+    "Customer lifecycle design",
+    "Support operations",
+    "CRM (Attio)",
+    "Usage reporting"
+   ]
+  },
+  {
+   "name": "People and talent",
+   "keywords": [
+    "Technical recruiting",
+    "Staff augmentation",
+    "People operations for remote teams",
+    "Contractor management"
+   ]
+  },
+  {
+   "name": "AI and automation",
+   "keywords": [
+    "Claude Code",
+    "AI agents",
+    "n8n",
+    "ManyChat",
+    "WhatsApp and Instagram automation"
+   ]
+  },
+  {
+   "name": "Software",
+   "keywords": [
+    "TypeScript",
+    "Next.js",
+    "NestJS",
+    "Supabase (Postgres)",
+    "Python",
+    "GitHub",
+    "PostHog",
+    "Linear"
+   ]
+  }
+ ],
+ "languages": [
+  {
+   "language": "Spanish",
+   "fluency": "native"
+  },
+  {
+   "language": "English",
+   "fluency": "professional; works with US and European clients since 2020"
+  }
+ ],
+ "projects": [
+  {
+   "name": "Agentic Delivery Workflow",
+   "description": "A written spec with my decisions, Claude Code sessions that write the code and its tests, and a QA agent that reviews the pull request and leaves a verdict. I merge. 202 pull requests merged across 9 repositories, 23 Oct to 18 Dec 2026; 82 with a QA verdict.",
+   "keywords": [
+    "Claude Code",
+    "GitHub",
+    "Linear",
+    "TypeScript"
+   ],
+   "entity": "Supertest",
+   "type": "Engineering"
+  },
+  {
+   "name": "School Plan and Usage Reports",
+   "description": "Customer Success sets each school's yearly plan: mock exam calendar and usage goals. The platform tracks it from real activity and emails every school its weekly usage on Mondays.",
+   "keywords": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "entity": "Supertest",
+   "type": "Product"
+  },
+  {
+   "name": "Saber 11 School Ranking",
+   "description": "Public site that ranks 11,137 schools and 1,115 municipalities on the 2026 national exam from open government data, with search and a profile per school. A report request form feeds the CRM.",
+   "keywords": [
+    "Next.js",
+    "Python",
+    "Supabase",
+    "Attio"
+   ],
+   "url": "https://www.supertest.co/resultados",
+   "entity": "Supertest",
+   "type": "Data"
+  },
+  {
+   "name": "Two-Session Mock Exam",
+   "description": "The Saber 11 mock in the official 2026 format: 254 questions in two 4.5-hour sessions, each with a server-side clock. Shipped across the API, school admin, student web app, mobile app and SDK.",
+   "keywords": [
+    "NestJS",
+    "Next.js",
+    "Supabase",
+    "TypeScript"
+   ],
+   "entity": "Supertest",
+   "type": "Product"
+  },
+  {
+   "name": "Saber Pro and TyT",
+   "description": "The official Saber Pro mock (136 questions in 4 h 40, with the written module), mocks by module, Saber TyT and academic periods by semester.",
+   "keywords": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "entity": "Supertest",
+   "type": "Product"
+  },
+  {
+   "name": "Homework and Live Quiz",
+   "description": "Homework: 1 to 15 questions with a deadline; students see the correction and the explanation. Live quiz: up to 10 questions on the projector; students vote from their phones with a 6-digit PIN.",
+   "keywords": [
+    "NestJS",
+    "Next.js",
+    "Supabase"
+   ],
+   "entity": "Supertest",
+   "type": "Product"
+  },
+  {
+   "name": "Supertest English",
+   "description": "Landing page for a new English product, plus a password-protected clickable prototype with student, school and admin views, using real questions from the bank.",
+   "keywords": [
+    "Next.js",
+    "Tailwind CSS",
+    "TypeScript"
+   ],
+   "url": "https://www.supertest.co/ingles",
+   "entity": "Supertest",
+   "type": "Product"
+  },
+  {
+   "name": "Customer Success Plan",
+   "description": "Six stages: handoff, onboarding, adoption, monthly follow-up, renewal and expansion. A weekly traffic-light check triggers a rescue plan when adoption drops. Goal agreed: 30%+ weekly active students. Proposed: 80%+ renewals.",
+   "keywords": [
+    "Claude Code",
+    "Attio",
+    "Supabase",
+    "n8n"
+   ],
+   "entity": "Supertest",
+   "type": "Success"
+  },
+  {
+   "name": "Sales Cockpit",
+   "description": "Daily list of who to contact on the live CRM pipeline: replies first, then overdue follow-ups, with one-click logging. Bulk instructions in plain language, approved before anything is written. 87 open deals at the time of the screenshot.",
+   "keywords": [
+    "Claude Code",
+    "Attio",
+    "n8n",
+    "ManyChat"
+   ],
+   "entity": "Supertest",
+   "type": "Sales"
+  },
+  {
+   "name": "Support Triage Agent",
+   "description": "Every morning it reads support chat, Slack and product errors, checks each case against production data (read-only) and opens a ticket for the right team. It never replies to customers. Over 20 tickets opened and routed in its first weeks.",
+   "keywords": [
+    "Claude Code",
+    "Crisp",
+    "Slack",
+    "PostHog",
+    "Supabase",
+    "Linear"
+   ],
+   "entity": "Supertest",
+   "type": "Support"
+  },
+  {
+   "name": "Customer Journey Map",
+   "description": "Interactive map of the B2B and B2C journey, from first touch to renewal. Each step shows its channels and what is still missing. The source of truth for the cockpit, ManyChat, n8n and the sales playbook.",
+   "keywords": [
+    "Claude Code",
+    "HTML / JS",
+    "Artifacts"
+   ],
+   "entity": "Supertest",
+   "type": "Success"
+  },
+  {
+   "name": "ManyChat Setup",
+   "description": "Instagram DMs and comments move to WhatsApp, triage separates schools from families, then follow-up, opt-out and fallback flows take over. Contacts sync to the CRM. 12 automations, one entry point for every social lead.",
+   "keywords": [
+    "ManyChat",
+    "WhatsApp",
+    "Instagram",
+    "n8n",
+    "Attio"
+   ],
+   "entity": "Supertest",
+   "type": "Sales"
+  },
+  {
+   "name": "Weekly Lead Review",
+   "description": "Every Friday it reads email, meeting notes and the calendar, and sends me on Slack the interested organizations with no open deal. It writes to the CRM only after I reply. A recent list: 11 leads from seven weeks of conversations.",
+   "keywords": [
+    "Claude Code",
+    "Gmail",
+    "Attio",
+    "Fireflies",
+    "Google Calendar",
+    "Slack"
+   ],
+   "entity": "Supertest",
+   "type": "Sales"
+  },
+  {
+   "name": "Exam Integrity Report",
+   "description": "After each mock exam it crosses exam records with product analytics: who sat the test, time away from it and possible copying signals. Read-only; I review each report before it goes to the school.",
+   "keywords": [
+    "Claude Code",
+    "Supabase",
+    "PostHog"
+   ],
+   "entity": "Supertest",
+   "type": "Success"
+  },
+  {
+   "name": "Question Bank Review",
+   "description": "Agents solve each question without seeing the answer key and compare our booklets with the official guide. I approve every change. 199 of 199 answer keys confirmed in the latest review.",
+   "keywords": [
+    "Claude Code",
+    "Supabase",
+    "Python"
+   ],
+   "entity": "Supertest",
+   "type": "Quality"
+  },
+  {
+   "name": "Agent Control Desk",
+   "description": "Eight permanent Claude sessions (sales, marketing, academic quality, admin, engineering, customer success, support, video) pass work through tickets and a shared board. A person approves what reaches a customer or production.",
+   "keywords": [
+    "Claude Code",
+    "Linear",
+    "Slack"
+   ],
+   "entity": "Supertest",
+   "type": "Operations"
+  }
+ ],
+ "meta": {
+  "canonical": "https://valentinrod.com/resume.json",
+  "lastModified": "2026-12-22T00:00:00",
+  "openTo": {
+   "roles": [
+    "Customer Success Manager",
+    "Head of Customer Success",
+    "Account Manager",
+    "Client Operations",
+    "GTM / Operations",
+    "People Operations",
+    "Technical Recruiter",
+    "Head of People"
+   ],
+   "arrangement": "Remote, on-site in Colombia, or relocation with visa sponsorship"
+  },
+  "timezone": "UTC-5, America/Bogota",
+  "otherPhones": [
+   "+1 754 202 5286"
+  ],
+  "bookACall": "https://calendly.com/avvyco/30min"
+ }
+}

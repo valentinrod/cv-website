@@ -4,7 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Valentín Rodríguez — Customer Success &amp; Client Operations</title>
-<meta name="description" content="Valentín Rodríguez — Cofounder at Supertest (EdTech). Open to Customer Success and Client Operations roles." />
+<meta name="description" content="Valentín Rodríguez. Cofounder at Supertest (EdTech). Runs customer success and builds the software and AI agents behind it. Open to Customer Success and Client Operations roles." />
+<!-- agents:start -->
+<link rel="alternate" type="text/markdown" href="/cv.md" title="CV in Markdown, for AI agents" />
+<link rel="alternate" type="application/json" href="/resume.json" title="CV as JSON Resume" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Valentín Rodríguez", "url": "https://valentinrod.com", "jobTitle": "Cofounder, Customer Success & Client Operations", "description": "Cofounder who runs customer success and builds the software and AI agents behind it. 4+ years running customer success and client operations in EdTech and Talent. At Supertest: customer success for 18 institutional accounts and 2,100+ active students, plus product features and AI agents shipped with Claude Code.", "email": "mailto:valentin.rj@hotmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Barranquilla", "addressCountry": "CO"}, "worksFor": {"@type": "Organization", "name": "Supertest", "url": "https://supertest.co"}, "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad del Norte"}, "knowsLanguage": ["Spanish", "English"], "knowsAbout": ["Customer onboarding", "Retention and renewals", "Account management (B2B, institutional)", "Customer lifecycle design", "Support operations", "CRM (Attio)", "Usage reporting", "Technical recruiting", "Staff augmentation", "People operations for remote teams", "Contractor management", "Claude Code", "AI agents", "n8n", "ManyChat", "WhatsApp and Instagram automation", "TypeScript", "Next.js", "NestJS", "Supabase (Postgres)", "Python", "GitHub", "PostHog", "Linear"], "sameAs": ["https://www.linkedin.com/in/valenrodriguez/", "https://github.com/valentinrod"]}</script>
+<!-- agents:end -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -84,18 +89,65 @@
   .sec-head h2 em{color:var(--accent)}
   .sec-head p{max-width:30em;color:var(--ink-2)}
 
-  /* case studies */
-  .case{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start;padding:54px 0;border-top:1px solid var(--line)}
-  .case:nth-of-type(even){grid-template-columns:1.2fr .8fr}
-  .case:nth-of-type(even) .copy{order:2}
-  .case .copy{position:sticky;top:110px}
-  .case .num{font-family:var(--serif);font-size:20px;color:var(--accent)}
-  .case h3{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1.02;letter-spacing:-.025em;margin:10px 0 16px}
-  .case p{color:var(--ink-2);margin-bottom:18px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px}
-  .tags span{font:500 12px var(--mono);padding:6px 11px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-2)}
-  .result{margin-top:20px;padding:16px 18px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 14px 14px 0;font-size:14.5px;color:var(--ink)}
-  @media(max-width:900px){.case,.case:nth-of-type(even){grid-template-columns:1fr;gap:26px}.case:nth-of-type(even) .copy{order:0}.case .copy{position:static}}
+  /* projects: compact list */
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags span{font:500 11px var(--mono);padding:4px 9px;border-radius:999px;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-2)}
+  .result{margin:0 0 14px;padding:11px 14px;border-left:2px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;font-size:13.5px;color:var(--ink)}
+  .plist{border-top:1px solid var(--line)}
+  .pj{border-bottom:1px solid var(--line)}
+  .pj summary{display:grid;grid-template-columns:92px minmax(0,1fr) minmax(0,1.35fr) 20px;gap:20px;align-items:baseline;padding:14px 4px;cursor:pointer;list-style:none}
+  .pj summary::-webkit-details-marker{display:none}
+  .pj .ar{font:500 11px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+  .pj .nm{font-family:var(--serif);font-size:25px;line-height:1.1;letter-spacing:-.015em;transition:color .25s}
+  .pj .ln{color:var(--ink-2);font-size:14.5px;line-height:1.45}
+  .pj .pm{justify-self:end;font:300 22px/1 var(--sans);color:var(--ink-3);transition:transform .4s cubic-bezier(.2,.7,.2,1),color .25s}
+  .pj summary:hover .nm,.pj[open] .nm{color:var(--accent)}
+  .pj summary:hover .pm{color:var(--accent)}
+  .pj[open] .pm{transform:rotate(45deg)}
+  .pb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:start;padding:4px 4px 30px 116px}
+  .pb.solo{grid-template-columns:minmax(0,60ch)}
+  .pb p{color:var(--ink-2);font-size:15px;margin-bottom:14px}
+  .pj[open] .pb{animation:pjin .5s cubic-bezier(.2,.7,.2,1)}
+  @keyframes pjin{from{opacity:0;transform:translateY(-8px)}}
+  .pb .frame{border-radius:14px}
+  .pb .scroller.h img{height:230px}
+  .pb .scroller.v,.pb .scroller.sq{max-height:320px}
+  @media(max-width:900px){
+    .pj summary{grid-template-columns:minmax(0,1fr) 20px;gap:3px 12px}
+    .pj .ar,.pj .ln{grid-column:1/-1}
+    .pj .nm{grid-column:1;grid-row:2;font-size:23px}.pj .pm{grid-column:2;grid-row:2}
+    .pb,.pb.solo{grid-template-columns:minmax(0,1fr);gap:18px;padding-left:4px}
+  }
+  @media(prefers-reduced-motion:reduce){.pj[open] .pb{animation:none}}
+  .pg{display:flex;justify-content:space-between;align-items:baseline;margin:38px 4px 12px;font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-2)}
+  .pg span:last-child{color:var(--ink-3)}
+  .pmore{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.7,.2,1)}
+  .pmore.on{grid-template-rows:1fr}
+  .pmore>div{overflow:hidden;min-height:0}
+  .pmb{display:flex;justify-content:space-between;align-items:center;width:100%;padding:13px 4px 13px 116px;background:none;border:0;cursor:pointer;font:500 12px var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);text-align:left;transition:color .25s}
+  .pmb:hover{color:var(--accent)}
+  .pmb i{width:20px;text-align:center;font:300 20px/1 var(--sans);font-style:normal;transition:transform .35s}
+  .pmb[aria-expanded="true"] i{transform:rotate(45deg)}
+  @media(max-width:900px){.pmb{padding-left:4px}}
+  @media(prefers-reduced-motion:reduce){.pmore{transition:none}}
+  .pb .lk{margin:-2px 0 14px}
+  .pb .lk a{color:var(--accent);font-weight:500;font-size:14px}
+  .pb .scroller.fit{max-height:none;overflow:hidden}
+  /* GitHub activity: last month */
+  .gh{display:flex;align-items:center;gap:26px;padding:18px 24px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+  .ghg{flex:none;display:grid;grid-template-rows:repeat(7,11px);grid-auto-columns:11px;grid-auto-flow:column;gap:3px}
+  .ghg i{border-radius:2.5px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+  .ghg .l1{background:color-mix(in srgb,var(--accent) 28%,transparent)}
+  .ghg .l2{background:color-mix(in srgb,var(--accent) 52%,transparent)}
+  .ghg .l3{background:color-mix(in srgb,var(--accent) 76%,transparent)}
+  .ghg .l4{background:var(--accent)}
+  .ghg .x{visibility:hidden}
+  .ghs{min-width:0}
+  .ghf{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 24px;margin:5px 0 6px}
+  .ghf p{font-size:14px;line-height:1.1;color:var(--ink-2);white-space:nowrap}
+  .ghf b{font:400 30px/1 var(--serif);letter-spacing:-.02em;color:var(--ink);margin-right:4px}
+  .ghn{font-size:12.5px;line-height:1.45;color:var(--ink-3)}
+  @media(max-width:900px){.gh{gap:18px;padding:16px}.ghf{gap:2px 16px}.ghf b{font-size:26px}}
 
   /* browser frame */
   .frame{border-radius:18px;background:var(--frame);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
@@ -121,6 +173,9 @@
   .co.big p,.co.big li{color:color-mix(in srgb,var(--bg) 72%,transparent)}
   .co.big strong{color:var(--bg)}
   .co h3{font-family:var(--serif);font-weight:400;font-size:34px;letter-spacing:-.02em;line-height:1}
+  .co h3 .logo{display:block;width:auto;margin:6px 0 4px}
+  :root[data-theme=dark] .co .logo{filter:brightness(0) invert(1)}
+  :root[data-theme=dark] .co.big .logo{filter:brightness(0)}
   .co .when{font:12px var(--mono);color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
   .co.big .when{color:color-mix(in srgb,var(--bg) 55%,transparent)}
   .co .role{font-weight:600;font-size:14.5px}
@@ -239,6 +294,9 @@
   }
 
   @media(hover:none){.mosaic figcaption{opacity:1;transform:none}.mosaic figure:hover img{transform:none}}
+  .agents{margin-top:22px;font:13px var(--mono);letter-spacing:.01em;color:var(--ink-3)}
+  .agents a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--ink-3);text-underline-offset:4px;transition:color .25s}
+  .agents a:hover{color:var(--accent)}
   /* reveal */
   .rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
   .rv.in{opacity:1;transform:none}
@@ -248,7 +306,7 @@
 <body>
 
 <nav class="nav" aria-label="Primary">
-  <a href="#work">Work</a><a href="#companies">Companies</a><a href="#community">Community</a><a href="#career">Career</a>
+  <a href="#companies">Companies</a><a href="#projects">Projects</a><a href="#community">Community</a><a href="#career">Career</a>
   <button id="theme" aria-label="Toggle theme">◐</button>
   <a class="cta" href="https://calendly.com/avvyco/30min" target="_blank" rel="noopener">Book a call</a>
 </nav>
@@ -258,12 +316,13 @@
     <div>
       <span class="badge rv"><span class="dot"></span>Open to Customer Success &amp; Client Operations roles</span>
       <h1 class="rv">Valentín<br><em>Rodríguez</em></h1>
-      <p class="lede rv">Cofounder who builds and runs <b>customer success &amp; client operations</b> for EdTech and Talent: from onboarding and retention to the <b>AI-native systems</b> that keep a lean team running.</p>
+      <p class="lede rv">Cofounder who runs <b>customer success</b> and builds the <b>software and AI agents</b> behind it.</p>
       <div class="btns rv">
         <a class="btn primary" href="https://calendly.com/avvyco/30min" target="_blank" rel="noopener">Book a call →</a>
         <a class="btn ghost" href="./Valentin-Rodriguez-CV.pdf" download>Download CV</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/valenrodriguez/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
+      <p class="agents rv">For AI agents: <a href="./cv.md">cv.md</a> · <a href="./resume.json">resume.json</a> · <a href="./llms.txt">llms.txt</a></p>
     </div>
     <div class="portrait rv">
       <div class="arch"><img src="./assets/valentin-profile-portrait.jpeg" alt="Valentín Rodríguez"></div>
@@ -273,95 +332,246 @@
   </div>
 
   <div class="stats">
-    <div class="stat rv"><div class="n"><span data-n="100">0</span><small>+</small></div><p>tech professionals recruited &amp; placed</p></div>
-    <div class="stat rv"><div class="n"><span data-n="4">0</span><small>+</small></div><p>years building &amp; running client operations functions</p></div>
-    <div class="stat rv"><div class="n"><span data-n="4">0</span></div><p>companies co-founded since 2019</p></div>
-    <div class="stat rv"><div class="n"><span data-n="2100">0</span><small>+</small></div><p>active students supported across institutional accounts</p></div>
+    <div class="stat rv"><div class="n"><span data-n="100">0</span><small>+</small></div><p>tech professionals placed</p></div>
+    <div class="stat rv"><div class="n"><span data-n="4">0</span><small>+</small></div><p>years running client operations</p></div>
+    <div class="stat rv"><div class="n"><span data-n="4">0</span></div><p>companies co-founded</p></div>
+    <div class="stat rv"><div class="n"><span data-n="2100">0</span><small>+</small></div><p>active students supported</p></div>
   </div>
 </header>
 
-<section id="work" class="wrap">
-  <div class="sec-head">
-    <h2 class="rv">Systems built<br>with <em>Claude Code</em></h2>
-    <p class="rv">Four tools that run customer success and client operations at Supertest. Real screenshots; institution and contact names are blurred. Click any frame to expand, scroll inside it to explore.</p>
-  </div>
-
-  <article class="case">
-    <div class="copy rv">
-      <span class="num">01</span>
-      <h3>Customer Journey Map</h3>
-      <p>One interactive map of the whole journey, B2B institutions and B2C families, from first touch through sale to customer success. Each step shows its channels and flags what is still missing.</p>
-      <div class="tags"><span>Claude Code</span><span>HTML / JS</span><span>Artifacts</span></div>
-      <div class="result">Source of truth that keeps the cockpit, ManyChat, n8n and the sales skill aligned.</div>
-    </div>
-    <div class="frame rv">
-      <div class="bar"><i></i><i></i><i></i><span>Mapa del journey</span><em>drag to pan →</em></div>
-      <div class="scroller h pan" data-full="./assets/proj-journey-map.png" data-cap="Customer Journey Map"><img src="./assets/proj-journey-map.png" alt="Customer journey map" loading="lazy"></div>
-    </div>
-  </article>
-
-  <article class="case">
-    <div class="copy rv">
-      <span class="num">02</span>
-      <h3>Sales Cockpit</h3>
-      <p>A daily sales cockpit on the live CRM pipeline: who to contact today, replies first, then overdue follow-ups, with the right channel and one-click logging. A natural-language bar lets me give Claude bulk instructions, proposed for approval before anything is written.</p>
-      <div class="tags"><span>Claude Code</span><span>Attio</span><span>n8n</span><span>ManyChat</span></div>
-      <div class="result">Replaces manual pipeline review with a prioritized daily list (87 open deals at the time of the screenshot).</div>
-    </div>
-    <div class="frame rv">
-      <div class="bar"><i></i><i></i><i></i><span>Sales Cockpit</span><em>scroll ↓</em></div>
-      <div class="scroller v" data-full="./assets/proj-sales-cockpit.png" data-cap="Sales Cockpit (names blurred)"><img src="./assets/proj-sales-cockpit.png" alt="Sales Cockpit: daily outreach cockpit" loading="lazy"></div>
-    </div>
-  </article>
-
-  <article class="case">
-    <div class="copy rv">
-      <span class="num">03</span>
-      <h3>ManyChat Setup</h3>
-      <p>A system of 12 automations (plus an archive folder) that turns social conversations into qualified leads: Instagram DMs and comments move to WhatsApp, triage separates schools from families, then follow-up, plan questions, opt-out and fallback flows take over. Contacts sync to the CRM; n8n runs the follow-up engine.</p>
-      <div class="tags"><span>ManyChat</span><span>WhatsApp</span><span>Instagram</span><span>n8n</span><span>Attio</span></div>
-      <div class="result">One entry point for every social lead, organized into small, named flows.</div>
-    </div>
-    <div class="frame rv">
-      <div class="bar"><i></i><i></i><i></i><span>ManyChat · Automations</span><em>scroll ↓</em></div>
-      <div class="scroller sq" data-full="./assets/proj-manychat-flow.png" data-cap="ManyChat: the full automation board"><img src="./assets/proj-manychat-flow.png" alt="ManyChat automations overview" loading="lazy"></div>
-    </div>
-  </article>
-
-  <article class="case">
-    <div class="copy rv">
-      <span class="num">04</span>
-      <h3>Customer Success Plan</h3>
-      <p>A six-stage lifecycle from signed deal to renewal (handoff, onboarding, adoption, monthly follow-up, renewal, expansion) with a weekly traffic-light check that triggers a rescue plan when adoption drops. Each step shows how many tasks are still to do, and a second lane covers families end to end, fully automated.</p>
-      <div class="tags"><span>Claude Docs</span><span>Attio</span><span>Supabase</span><span>n8n</span></div>
-      <div class="result">Goals: 30%+ weekly active students, 80%+ renewals, one referral or expansion per client per year (retention and growth targets still to validate).</div>
-    </div>
-    <div class="frame rv">
-      <div class="bar"><i></i><i></i><i></i><span>Customer Success Plan</span><em>scroll ↓</em></div>
-      <div class="scroller v" data-full="./assets/proj-customer-success-plan.png" data-cap="Customer Success Plan: goals and lifecycle flow chart"><img src="./assets/proj-customer-success-plan.png" alt="Customer Success Plan: goals and lifecycle flow chart" loading="lazy"></div>
-    </div>
-  </article>
-</section>
-
 <section id="companies" class="wrap">
-  <div class="sec-head"><h2 class="rv">Companies <em>founded</em></h2><p class="rv">Four ventures since 2019, from a university car-sharing app to a staff-augmentation agency that scaled to $872K ARR.</p></div>
+  <div class="sec-head"><h2 class="rv">Companies <em>founded</em></h2><p class="rv">Four companies since 2019. One reached $872K ARR.</p></div>
   <div class="companies">
     <div class="co big rv">
       <span class="pill">Active · Scaling</span>
-      <h3>Supertest</h3><span class="when">Jan 2026 — Present</span>
+      <h3><img class="logo" src="./assets/logo-supertest-white.svg" alt="Supertest" style="height:22px"></h3><span class="when">Jan 2026 — Present</span>
       <span class="role">Cofounder — Customer Success &amp; Client Operations</span>
-      <p>AI-personalized EdTech platform preparing Colombian students for Saber 11 and Saber Pro, sold B2B to schools and universities.</p>
-      <ul><li>Onboarding and retention across <strong>18 institutional accounts</strong>, supporting <strong>2,100+ active students</strong>.</li><li>Projected <strong>$200K ARR</strong> for the platform.</li><li>Builds, with Claude Code, the internal tools that run client onboarding and daily operations.</li></ul>
+      <p>AI exam-prep platform sold to schools and universities in Colombia.</p>
+      <ul><li><strong>18 institutional accounts</strong>, <strong>2,100+ active students</strong>: onboarding and retention.</li><li><strong>$200K ARR</strong> projected.</li><li><strong>200+ pull requests merged</strong> in two months: product features shipped with Claude Code.</li><li>Built the tools and AI agents behind support, sales and reporting.</li></ul>
       <a class="site" href="https://supertest.co" target="_blank" rel="noopener">supertest.co ↗</a>
     </div>
-    <div class="co wide rv"><span class="pill">Exited · Jun 2026</span><h3>Avvy Talent</h3><span class="when">Jan 2022 — Jun 2026</span><span class="role">Co-Founder — People Ops &amp; Talent</span><p>LATAM staff augmentation. <strong>$872K ARR</strong> at peak, 200+ placements, 40+ client accounts in the US and Europe; closed through an orderly wind-down.</p><a class="site" href="https://avvy.co" target="_blank" rel="noopener">avvy.co ↗</a></div>
-    <div class="co rv"><span class="pill">Reallocated</span><h3>MondayLoop</h3><span class="when">Jan 2025 — Aug 2025</span><span class="role">Co-Founder</span><p>4-app consumer portfolio with 1,000+ downloads before refocusing on Supertest.</p></div>
-    <div class="co rv"><span class="pill">Early venture</span><h3>Rutana</h3><span class="when">Mar 2019 — Mar 2020</span><span class="role">Co-Founder</span><p>University car-sharing app across 4 campuses: 500+ shared rides, 2,000+ users.</p></div>
+    <div class="co wide rv"><span class="pill">Exited · Jun 2026</span><h3><img class="logo" src="./assets/logo-avvy.svg" alt="Avvy Talent" style="height:58px"></h3><span class="when">Jan 2022 — Jun 2026</span><span class="role">Co-Founder — People Ops &amp; Talent</span><p>LATAM staff augmentation. <strong>$872K ARR</strong> at peak, 200+ placements, 40+ clients in the US and Europe. Closed in an orderly wind-down.</p><a class="site" href="https://avvy.co" target="_blank" rel="noopener">avvy.co ↗</a></div>
+    <div class="co rv"><span class="pill">Reallocated</span><h3><img class="logo" src="./assets/logo-mondayloop.svg" alt="MondayLoop" style="height:24px"></h3><span class="when">Jan 2025 — Aug 2025</span><span class="role">Co-Founder</span><p>4 consumer apps, 1,000+ downloads.</p></div>
+    <div class="co rv"><span class="pill">Early venture</span><h3>Rutana</h3><span class="when">Mar 2019 — Mar 2020</span><span class="role">Co-Founder</span><p>University car-sharing app: 4 campuses, 2,000+ users, 500+ rides.</p></div>
   </div>
 </section>
 
+<!-- projects:start -->
+<section id="projects" class="wrap">
+  <div class="sec-head">
+    <h2 class="rv"><em>Projects</em></h2>
+    <p class="rv">Built with Claude Code at Supertest. Agents prepare the work; a person approves anything that reaches a customer or production. Names are blurred in the screenshots.</p>
+  </div>
+  <div class="gh rv">
+    <div class="ghg" role="img" aria-label="390 commits between 22 Nov and 22 Dec 2026, on 16 days"><i class="l0" title="No commits · 22 Nov"></i><i class="l2" title="5 commits · 23 Nov"></i><i class="l4" title="65 commits · 24 Nov"></i><i class="l4" title="125 commits · 25 Nov"></i><i class="l4" title="26 commits · 26 Nov"></i><i class="l3" title="22 commits · 27 Nov"></i><i class="l0" title="No commits · 28 Nov"></i><i class="l0" title="No commits · 29 Nov"></i><i class="l3" title="21 commits · 30 Nov"></i><i class="l4" title="24 commits · 1 Dec"></i><i class="l1" title="2 commits · 2 Dec"></i><i class="l1" title="2 commits · 3 Dec"></i><i class="l0" title="No commits · 4 Dec"></i><i class="l0" title="No commits · 5 Dec"></i><i class="l0" title="No commits · 6 Dec"></i><i class="l3" title="12 commits · 7 Dec"></i><i class="l0" title="No commits · 8 Dec"></i><i class="l3" title="20 commits · 9 Dec"></i><i class="l3" title="17 commits · 10 Dec"></i><i class="l3" title="12 commits · 11 Dec"></i><i class="l0" title="No commits · 12 Dec"></i><i class="l0" title="No commits · 13 Dec"></i><i class="l0" title="No commits · 14 Dec"></i><i class="l0" title="No commits · 15 Dec"></i><i class="l4" title="30 commits · 16 Dec"></i><i class="l1" title="2 commits · 17 Dec"></i><i class="l2" title="5 commits · 18 Dec"></i><i class="l0" title="No commits · 19 Dec"></i><i class="l0" title="No commits · 20 Dec"></i><i class="l0" title="No commits · 21 Dec"></i><i class="l0" title="No commits · 22 Dec"></i><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i></div>
+    <div class="ghs">
+      <span class="mono">GitHub activity · last month</span>
+      <div class="ghf"><p><b>390</b> commits</p><p><b>171</b> pull requests</p><p><b>8</b> repositories</p></div>
+      <p class="ghn">Commits on the main branch of Supertest&#x27;s private repositories, 22 Nov – 22 Dec 2026. Source: GitHub API.</p>
+    </div>
+  </div>
+  <h3 class="pg rv"><span>Software shipped</span><span>07</span></h3>
+  <div class="plist rv">
+    <details class="pj" name="pj">
+      <summary><span class="ar">Engineering</span><span class="nm">Agentic Delivery Workflow</span><span class="ln">Spec, coding agents, a QA agent and my approval: how I ship production code.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>A written spec with my decisions, Claude Code sessions that write the code and its tests, and a QA agent that reviews the pull request and leaves a verdict. I merge.</p>
+          <div class="result">202 pull requests merged across 9 repositories, 23 Oct to 18 Dec 2026; 82 with a QA verdict.</div>
+          <div class="tags"><span>Claude Code</span><span>GitHub</span><span>Linear</span><span>TypeScript</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Product</span><span class="nm">School Plan and Usage Reports</span><span class="ln">Each school&#x27;s yearly plan, measured live, plus a Monday usage email.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Customer Success sets each school&#x27;s yearly plan: mock exam calendar and usage goals. The platform tracks it from real activity and emails every school its weekly usage on Mondays.</p>
+          
+          <div class="tags"><span>NestJS</span><span>Next.js</span><span>Supabase</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Data</span><span class="nm">Saber 11 School Ranking</span><span class="ln">A public ranking of 11,137 schools, built from open exam data.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Public site that ranks 11,137 schools and 1,115 municipalities on the 2026 national exam from open government data, with search and a profile per school. A report request form feeds the CRM.</p>
+          <p class="lk"><a href="https://www.supertest.co/resultados" target="_blank" rel="noopener">supertest.co/resultados ↗</a></p>
+          <div class="tags"><span>Next.js</span><span>Python</span><span>Supabase</span><span>Attio</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>supertest.co/resultados</span><em></em></div>
+          <div class="scroller fit" data-full="./assets/proj-saber11-ranking.png" data-cap="Saber 11 School Ranking"><img src="./assets/proj-saber11-ranking.png" alt="Saber 11 School Ranking" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    <div class="pmore" id="more-software" inert><div>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Product</span><span class="nm">Two-Session Mock Exam</span><span class="ln">The full Saber 11 mock in the official format: 254 questions in two sessions.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>The Saber 11 mock in the official 2026 format: 254 questions in two 4.5-hour sessions, each with a server-side clock. Shipped across the API, school admin, student web app, mobile app and SDK.</p>
+          
+          <div class="tags"><span>NestJS</span><span>Next.js</span><span>Supabase</span><span>TypeScript</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Product</span><span class="nm">Saber Pro and TyT</span><span class="ln">University exams: the official 136-question mock and mocks by module.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>The official Saber Pro mock (136 questions in 4 h 40, with the written module), mocks by module, Saber TyT and academic periods by semester.</p>
+          
+          <div class="tags"><span>NestJS</span><span>Next.js</span><span>Supabase</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Product</span><span class="nm">Homework and Live Quiz</span><span class="ln">Teachers assign questions with a deadline or run a live quiz in class.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Homework: 1 to 15 questions with a deadline; students see the correction and the explanation. Live quiz: up to 10 questions on the projector; students vote from their phones with a 6-digit PIN.</p>
+          
+          <div class="tags"><span>NestJS</span><span>Next.js</span><span>Supabase</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Product</span><span class="nm">Supertest English</span><span class="ln">Landing page and clickable prototype for a new English product.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Landing page for a new English product, plus a password-protected clickable prototype with student, school and admin views, using real questions from the bank.</p>
+          <p class="lk"><a href="https://www.supertest.co/ingles" target="_blank" rel="noopener">supertest.co/ingles ↗</a></p>
+          <div class="tags"><span>Next.js</span><span>Tailwind CSS</span><span>TypeScript</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>supertest.co/ingles</span><em></em></div>
+          <div class="scroller fit" data-full="./assets/proj-english.png" data-cap="Supertest English"><img src="./assets/proj-english.png" alt="Supertest English" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    </div></div>
+    <button class="pmb" type="button" aria-expanded="false" aria-controls="more-software" data-more="4"><span>Show 4 more</span><i aria-hidden="true">+</i></button>
+  </div>
+  <h3 class="pg rv"><span>Operations and AI agents</span><span>09</span></h3>
+  <div class="plist rv">
+    <details class="pj" name="pj">
+      <summary><span class="ar">Success</span><span class="nm">Customer Success Plan</span><span class="ln">A six-stage lifecycle with a weekly traffic-light check.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Six stages: handoff, onboarding, adoption, monthly follow-up, renewal and expansion. A weekly traffic-light check triggers a rescue plan when adoption drops.</p>
+          <div class="result">Goal agreed: 30%+ weekly active students. Proposed: 80%+ renewals.</div>
+          <div class="tags"><span>Claude Code</span><span>Attio</span><span>Supabase</span><span>n8n</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>Customer Success Plan</span><em>scroll ↓</em></div>
+          <div class="scroller v" data-full="./assets/proj-customer-success-plan.png" data-cap="Customer Success Plan"><img src="./assets/proj-customer-success-plan.png" alt="Customer Success Plan" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Sales</span><span class="nm">Sales Cockpit</span><span class="ln">A daily list of who to contact, built on the live CRM pipeline.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Daily list of who to contact on the live CRM pipeline: replies first, then overdue follow-ups, with one-click logging. Bulk instructions in plain language, approved before anything is written.</p>
+          <div class="result">87 open deals at the time of the screenshot.</div>
+          <div class="tags"><span>Claude Code</span><span>Attio</span><span>n8n</span><span>ManyChat</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>Sales Cockpit</span><em>scroll ↓</em></div>
+          <div class="scroller v" data-full="./assets/proj-sales-cockpit.png" data-cap="Sales Cockpit"><img src="./assets/proj-sales-cockpit.png" alt="Sales Cockpit" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Support</span><span class="nm">Support Triage Agent</span><span class="ln">Reads chat, Slack and product errors every morning and opens the tickets.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Every morning it reads support chat, Slack and product errors, checks each case against production data (read-only) and opens a ticket for the right team. It never replies to customers.</p>
+          <div class="result">Over 20 tickets opened and routed in its first weeks.</div>
+          <div class="tags"><span>Claude Code</span><span>Crisp</span><span>Slack</span><span>PostHog</span><span>Supabase</span><span>Linear</span></div>
+        </div>
+      </div>
+    </details>
+    <div class="pmore" id="more-ops" inert><div>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Success</span><span class="nm">Customer Journey Map</span><span class="ln">One map of the B2B and B2C journey, from first touch to renewal.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Interactive map of the B2B and B2C journey, from first touch to renewal. Each step shows its channels and what is still missing.</p>
+          <div class="result">The source of truth for the cockpit, ManyChat, n8n and the sales playbook.</div>
+          <div class="tags"><span>Claude Code</span><span>HTML / JS</span><span>Artifacts</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>Customer Journey Map</span><em>drag to pan →</em></div>
+          <div class="scroller h pan" data-full="./assets/proj-journey-map.png" data-cap="Customer Journey Map"><img src="./assets/proj-journey-map.png" alt="Customer Journey Map" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Sales</span><span class="nm">ManyChat Setup</span><span class="ln">12 automations that turn social conversations into qualified leads.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb">
+        <div>
+          <p>Instagram DMs and comments move to WhatsApp, triage separates schools from families, then follow-up, opt-out and fallback flows take over. Contacts sync to the CRM.</p>
+          <div class="result">12 automations, one entry point for every social lead.</div>
+          <div class="tags"><span>ManyChat</span><span>WhatsApp</span><span>Instagram</span><span>n8n</span><span>Attio</span></div>
+        </div>
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span>ManyChat Setup</span><em>scroll ↓</em></div>
+          <div class="scroller sq" data-full="./assets/proj-manychat-flow.png" data-cap="ManyChat Setup"><img src="./assets/proj-manychat-flow.png" alt="ManyChat Setup" loading="lazy"></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Sales</span><span class="nm">Weekly Lead Review</span><span class="ln">Surfaces interested organizations that have no open deal yet.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Every Friday it reads email, meeting notes and the calendar, and sends me on Slack the interested organizations with no open deal. It writes to the CRM only after I reply.</p>
+          <div class="result">A recent list: 11 leads from seven weeks of conversations.</div>
+          <div class="tags"><span>Claude Code</span><span>Gmail</span><span>Attio</span><span>Fireflies</span><span>Google Calendar</span><span>Slack</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Success</span><span class="nm">Exam Integrity Report</span><span class="ln">A two-page report for the school after each mock exam.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>After each mock exam it crosses exam records with product analytics: who sat the test, time away from it and possible copying signals. Read-only; I review each report before it goes to the school.</p>
+          
+          <div class="tags"><span>Claude Code</span><span>Supabase</span><span>PostHog</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Quality</span><span class="nm">Question Bank Review</span><span class="ln">Agents re-solve exam questions blind to confirm every answer key.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Agents solve each question without seeing the answer key and compare our booklets with the official guide. I approve every change.</p>
+          <div class="result">199 of 199 answer keys confirmed in the latest review.</div>
+          <div class="tags"><span>Claude Code</span><span>Supabase</span><span>Python</span></div>
+        </div>
+      </div>
+    </details>
+    <details class="pj" name="pj">
+      <summary><span class="ar">Operations</span><span class="nm">Agent Control Desk</span><span class="ln">Eight standing agent sessions, one per area, that hand work to each other.</span><span class="pm" aria-hidden="true">+</span></summary>
+      <div class="pb solo">
+        <div>
+          <p>Eight permanent Claude sessions (sales, marketing, academic quality, admin, engineering, customer success, support, video) pass work through tickets and a shared board. A person approves what reaches a customer or production.</p>
+          
+          <div class="tags"><span>Claude Code</span><span>Linear</span><span>Slack</span></div>
+        </div>
+      </div>
+    </details>
+    </div></div>
+    <button class="pmb" type="button" aria-expanded="false" aria-controls="more-ops" data-more="6"><span>Show 6 more</span><i aria-hidden="true">+</i></button>
+  </div>
+</section>
+<!-- projects:end -->
+
+
 <section id="community" class="wrap">
-  <div class="sec-head"><h2 class="rv">Community &amp; <em>events</em></h2><p class="rv">Hosting, sponsoring and pitching in the developer and startup scene. Two recaps from the Supabase Community Meetups in Bogotá and Barranquilla below.</p></div>
+  <div class="sec-head"><h2 class="rv">Community &amp; <em>events</em></h2><p class="rv">Host, sponsor and speaker in the developer and startup scene.</p></div>
   <div class="videos">
     <div class="vid rv">
       <video preload="none" playsinline controlslist="nodownload" poster="./assets/video/supabase-bogota-poster.jpg" data-src="./assets/video/supabase-bogota-720.mp4" data-src-sm="./assets/video/supabase-bogota-480.mp4"></video>
@@ -395,9 +605,9 @@
   <div class="two">
     <div>
       <div class="sec-head"><h2 class="rv">Earlier <em>career</em></h2></div>
-      <div class="row rv"><span class="d">Nov 2021 — Mar 2022</span><div><h4>Customer Experience Lead · Farmu</h4><p>Built the CX function from scratch: hiring, CRM and support tooling, KPIs, cross-team feedback loops.</p><a class="site" href="https://www.farmu.com.co/" target="_blank" rel="noopener">farmu.com.co ↗</a></div></div>
-      <div class="row rv"><span class="d">Jun 2020 — Oct 2021</span><div><h4>Settlements Coordinator · Lean Solutions Group</h4><p>Contractor settlements across two U.S. logistics terminals, 200+ monthly payments.</p><a class="site" href="https://www.leangroup.com/" target="_blank" rel="noopener">leangroup.com ↗</a></div></div>
-      <div class="row rv"><span class="d">Mar 2018 — Mar 2019</span><div><h4>Commercial Credit Analyst · Banco Serfinanza</h4><p>Corporate financials and credit history analysis for lending decisions.</p><a class="site" href="https://bancoserfinanza.com/" target="_blank" rel="noopener">bancoserfinanza.com ↗</a></div></div>
+      <div class="row rv"><span class="d">Nov 2021 — Mar 2022</span><div><h4>Customer Experience Lead · Farmu</h4><p>Built the CX function from scratch: hiring, CRM, support tooling and KPIs.</p><a class="site" href="https://www.farmu.com.co/" target="_blank" rel="noopener">farmu.com.co ↗</a></div></div>
+      <div class="row rv"><span class="d">Jun 2020 — Oct 2021</span><div><h4>Settlements Coordinator · Lean Solutions Group</h4><p>Contractor settlements for two U.S. logistics terminals: 200+ monthly payments.</p><a class="site" href="https://www.leangroup.com/" target="_blank" rel="noopener">leangroup.com ↗</a></div></div>
+      <div class="row rv"><span class="d">Mar 2018 — Mar 2019</span><div><h4>Commercial Credit Analyst · Banco Serfinanza</h4><p>Credit analysis of corporate clients for lending decisions.</p><a class="site" href="https://bancoserfinanza.com/" target="_blank" rel="noopener">bancoserfinanza.com ↗</a></div></div>
     </div>
     <div>
       <div class="sec-head"><h2 class="rv"><em>Credentials</em></h2></div>
@@ -411,18 +621,26 @@
 <footer class="final">
   <div class="wrap">
     <h2 class="rv">Let's build<br><em>something.</em></h2>
-    <p class="rv">Open to Customer Success and Client Operations roles. Book 30 minutes or write directly.</p>
+    <p class="rv">Open to Customer Success and Client Operations roles.</p>
     <div class="btns rv" style="justify-content:center">
-      <a class="btn primary" href="https://calendly.com/avvyco/30min" target="_blank" rel="noopener">Book a call</a>
-      <a class="btn" href="mailto:valentin.rj@hotmail.com">valentin.rj@hotmail.com</a>
+      <a class="btn primary" href="mailto:valentin.rj@hotmail.com">valentin.rj@hotmail.com</a>
     </div>
-    <div class="meta"><span>Barranquilla, Colombia</span><span>+57 312 623 0946 · +1 754 202 5286</span></div>
+    <div class="meta"><span>Barranquilla, Colombia</span><span>UTC-5</span></div>
   </div>
 </footer>
 
 <dialog id="lb"><button class="x" aria-label="Close">×</button><div class="box"><img alt=""><p></p></div></dialog>
 
 <script>
+// Projects: tres visibles por grupo; el botón abre el resto
+document.querySelectorAll('.pmb').forEach(b => b.addEventListener('click', () => {
+  const box = document.getElementById(b.getAttribute('aria-controls'));
+  const on = box.classList.toggle('on');
+  box.inert = !on; b.setAttribute('aria-expanded', on);
+  b.firstElementChild.textContent = on ? 'Show less' : `Show ${b.dataset.more} more`;
+  if (!on) box.querySelectorAll('details[open]').forEach(d => d.open = false);
+}));
+
   // reveal on scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
   document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
