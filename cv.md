@@ -29,7 +29,6 @@ Cofounder who runs customer success and builds the software and AI agents behind
 - 2,100+ active students supported
 - $200K ARR projected for Supertest
 - $872K ARR at peak at Avvy Talent, with 200+ placements across 40+ client accounts
-- 100+ tech professionals recruited and placed
 - 4 companies co-founded since 2019
 - 202 pull requests merged across 9 repositories, 23 Oct to 18 Dec 2026
 
