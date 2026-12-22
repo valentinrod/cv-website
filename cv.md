@@ -15,7 +15,7 @@ Cofounder who runs customer success and builds the software and AI agents behind
 - Open to roles: Customer Success Manager, Head of Customer Success, Account Manager, Client Operations, GTM / Operations, People Operations, Technical Recruiter, Head of People
 - Work arrangement: Remote, on-site in Colombia, or relocation with visa sponsorship
 - Languages: Spanish (native); English (professional; works with US and European clients since 2020)
-- Email: valentin.rj@hotmail.com
+- Email: hello@valentinrod.com
 - Phone: +57 312 623 0946 (Colombia); +1 754 202 5286 (United States)
 - LinkedIn: https://www.linkedin.com/in/valenrodriguez/
 - GitHub: https://github.com/valentinrod (the work is in private repositories, so the public profile shows little activity)
